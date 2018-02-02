@@ -3,7 +3,7 @@
 In this meeting we divided the teamwork in two parts, the documentation and the coding.
 ###  1. Documentation
 Jorge was responsible of:
-* Review the stakeholders definition.
+* Review the stakeholders definition (section 4).
 * Refactor Citizens List view (section 9.2).
 * Write the minutes.
 
